@@ -297,7 +297,7 @@ def build_standard_main(cfg: dict) -> str:
         <p class="kicker" style="color:rgba(255,255,255,.85)">{cfg['kicker']}</p>
 {hero_extra}        <h1 class="title">{cfg['h1']}</h1>
 {paras}        <div class="actions" style="margin-top:16px">
-          <a class="btn primary" href="https://line.me/ti/p/F2MWlK47xD" target="_blank" rel="noopener">加 Line 詢問</a>
+          <a class="btn primary" href="https://line.me/R/ti/p/@281uducw" target="_blank" rel="noopener">加 Line 詢問</a>
           <a class="btn ghost" href="#space-config-gallery" style="color:#fff;border-color:rgba(255,255,255,.22);background:rgba(255,255,255,.08)">查看空間配置</a>
         </div>
       </div>
@@ -387,9 +387,9 @@ def build_standard_main(cfg: dict) -> str:
       <div class="container">
         <h2>預約與詢問</h2>
         <div class="card">
-          <p><strong>全採預約制</strong>｜請加 Line 詢問／預約（Line ID：<strong>0911252302</strong>）。</p>
+          <p><strong>全採預約制</strong>｜請加 Line 詢問／預約（Line ID：<strong>@281uducw</strong>）。</p>
           <div class="actions" style="margin-top:10px">
-            <a class="btn primary" href="https://line.me/ti/p/F2MWlK47xD" target="_blank" rel="noopener">加 Line 詢問</a>
+            <a class="btn primary" href="https://line.me/R/ti/p/@281uducw" target="_blank" rel="noopener">加 Line 詢問</a>
             <a class="btn ghost" href="../pages/book">前往預約頁</a>
           </div>
         </div>
@@ -761,9 +761,9 @@ def build_pages(cfg_map: dict[str, dict]) -> None:
       <div class="container">
         <h2>預約與詢問</h2>
         <div class="card">
-          <p><strong>全採預約制</strong>｜請加 Line 詢問／預約（Line ID：<strong>0911252302</strong>）。</p>
+          <p><strong>全採預約制</strong>｜請加 Line 詢問／預約（Line ID：<strong>@281uducw</strong>）。</p>
           <div class="actions" style="margin-top:10px">
-            <a class="btn primary" href="https://line.me/ti/p/F2MWlK47xD" target="_blank" rel="noopener">加 Line 詢問</a>
+            <a class="btn primary" href="https://line.me/R/ti/p/@281uducw" target="_blank" rel="noopener">加 Line 詢問</a>
             <a class="btn ghost" href="../pages/book">前往預約頁</a>
           </div>
         </div>

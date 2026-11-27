@@ -198,7 +198,7 @@
     } catch (error) {
       statusNode.textContent = "";
       errorNode.hidden = false;
-      errorNode.textContent = "目前無法同步活動檔期，請稍後重新整理，或直接加 Line 詢問日期。";
+      errorNode.textContent = "目前無法同步活動檔期，請稍後重新整理，或直接加 LINE 官方帳號 詢問日期。";
     }
   }
 
