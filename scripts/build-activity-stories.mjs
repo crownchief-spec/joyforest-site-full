@@ -1,8 +1,10 @@
 #!/usr/bin/env node
 import fs from "node:fs";
 import path from "node:path";
+import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 
-const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dataPath = path.join(root, "assets/data/activity-stories.json");
 const data = JSON.parse(fs.readFileSync(dataPath, "utf8"));
 const stories = data.stories;
@@ -238,7 +240,7 @@ const hub = `${head({title: "森林故事｜真實活動、攝影與聚會分享
   <main>
     <section class="activity-stories-hero"><div class="container"><p class="kicker">JOYFOREST STORIES</p><h1>森林故事</h1><p>從真實客戶與合作創作者的照片、影片，看森林場地如何安排攝影、戶外電影、烤肉、營火、親子、寵物與團體活動。</p><div class="activity-stories-summary"><span><strong>${stories.length}</strong> 則活動故事</span><span>照片與影片皆有文字描述</span><span>合作 IG 帳號保留可點擊連結</span></div></div></section>
     <section class="section tight activity-story-filter" aria-labelledby="filter-title"><div class="container"><h2 id="filter-title">依活動關鍵字找故事</h2><div class="activity-story-tags activity-story-tags--filter"><a class="activity-story-tag is-active" href="/pages/stories#story-list" data-filter="">全部故事</a>${allTags.map(tag => `<a class="activity-story-tag" href="${tagUrl(tag)}" data-filter="${esc(tag)}">${esc(tag)}</a>`).join("")}</div></div></section>
-    <section class="section activity-stories-list" id="story-list" aria-labelledby="story-list-title"><div class="container"><div class="activity-story-list-heading"><div><p class="kicker">REAL EXPERIENCES</p><h2 id="story-list-title">真實活動分享</h2></div><p id="activity-story-count" aria-live="polite">共 ${stories.length} 則</p></div><div class="activity-story-grid">${stories.map(cardHtml).join("\n")}</div><p class="activity-story-empty" hidden>目前沒有符合此標籤的故事，請改選其他關鍵字。</p></div></section>
+    <section class="section activity-stories-list" id="story-list" aria-labelledby="story-list-title"><div class="container"><div class="activity-story-list-heading"><div><p class="kicker">REAL EXPERIENCES</p><h2 id="story-list-title">真實活動分享</h2></div><p id="activity-story-count" aria-live="polite">共 ${stories.length} 則</p></div><div class="activity-story-grid">${stories.map(cardHtml).join("\n")}</div><p class="activity-story-empty" hidden>目前沒有符合此標籤的故事，請改選其他關鍵字。</p><p class="small"><a href="/stories/forest-proposal-ohana-surprise">閱讀 Ohana 森林驚喜求婚故事</a></p></div></section>
   </main>
   <div id="site-footer"></div>
   <div id="cta-global"></div>
@@ -272,4 +274,5 @@ for (const story of stories) {
   fs.writeFileSync(path.join(dir, "index.html"), buildArticle(story));
 }
 
+execFileSync(process.env.SEO_PYTHON || "python3", [path.join(root, "scripts/sync-seo.py")], { stdio: "inherit" });
 console.log(JSON.stringify({stories: stories.length, tags: allTags.length, output: "pages/stories.html + stories/*/index.html"}, null, 2));

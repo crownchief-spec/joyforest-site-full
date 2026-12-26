@@ -18,7 +18,11 @@
 /seo/taoyuan-photo-location/     /                              301
 /seo/taoyuan-photo-location.html /                              301
 /pages/baby-party                 /pages/baby-grab              301
+/pages/baby-party/                /pages/baby-grab              301
+/pages/baby-party.html            /pages/baby-grab              301
 /pages/private-event              /seo/private-event-venue      301
+/pages/private-event/             /seo/private-event-venue      301
+/pages/private-event.html         /seo/private-event-venue      301
 /pages/forest-first-birthday-stay-plan /pages/baby-grab           301
 /pages/forest-first-birthday-stay-plan/ /pages/baby-grab          301
 /pages/forest-first-birthday-stay-plan.html /pages/baby-grab         301
@@ -26,3 +30,8 @@
 /pages/family-party/            /pages/birthday-party           301
 /pages/family-party.html        /pages/birthday-party           301
 /reviews/                         /                              301
+/reviews                          /                              301
+/reviews/index.html               /                              301
+/stories/                         /pages/stories                 301
+/stories                          /pages/stories                 301
+/stories/index.html               /pages/stories                 301

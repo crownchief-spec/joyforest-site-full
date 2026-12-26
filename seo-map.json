@@ -14,8 +14,9 @@
       "title": "桃園森林活動包場｜20 人內共享室內外空間與豐富設備｜Joyforest 揪好森",
       "description": "桃園楊梅森林活動包場，少少幾位好友也能包下完整場地。20 人內共享冷氣室內空間、兩片草地、戶外廚房、卡拉 OK、Switch 與戶外電影。",
       "canonical": "https://joyforest.tw/",
-      "heroImage": "assets/images/hero/joyforest-forest-venue-aerial.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/home-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/hero/joyforest-forest-venue-aerial.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/home-social-affa03020cde.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/hero/joyforest-forest-venue-aerial.webp",
       "schemaType": [
         "FAQPage",
         "LocalBusiness",
@@ -26,13 +27,28 @@
       "noindex": false
     },
     {
+      "pageFile": "404.html",
+      "route": "/404",
+      "title": "找不到頁面｜Joyforest 揪好森",
+      "description": "你要找的頁面不存在，請回到 Joyforest 揪好森首頁或查看活動設備、檔期與預約資訊。",
+      "canonical": "",
+      "heroImage": "",
+      "ogImage": "https://joyforest.tw/assets/images/og/404-social-e3982f88af85.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/hero/joyforest-forest-venue-logo.png",
+      "schemaType": [
+        "WebPage"
+      ],
+      "noindex": true
+    },
+    {
       "pageFile": "pages/about.html",
       "route": "/pages/about",
       "title": "關於我們｜Joyforest 揪好森",
       "description": "關於 Joyforest 揪好森：桃園楊梅單組預約制的森林活動包場，提供室內外空間與多種活動設備。",
       "canonical": "https://joyforest.tw/pages/about",
-      "heroImage": "../assets/images/hero/joyforest-forest-venue-aerial.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/pages-about-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/hero/joyforest-forest-venue-aerial.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-about-social-e37eb8efc76f.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/photography/joyforest-aerial-grass-photo-zone-campsite-01.webp",
       "schemaType": [
         "BreadcrumbList",
         "WebPage"
@@ -45,8 +61,9 @@
       "title": "活動場地檔期查詢｜可預約日期｜Joyforest 揪好森",
       "description": "查詢 Joyforest 桃園森林活動包場未來六個月檔期。每一場都能自在享用完整場地；週一至週四（非國定假日）NT$10,800；週五至週日及國定假日 NT$13,800。",
       "canonical": "https://joyforest.tw/pages/activity-availability",
-      "heroImage": "../assets/images/activity-equipment/forest-night-family-pet-party.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/pages-activity-availability-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/activity-equipment/forest-night-family-pet-party.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-activity-availability-social-5fbee51c4f52.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/activity-equipment/forest-night-family-pet-party.webp",
       "schemaType": [
         "BreadcrumbList",
         "FAQPage",
@@ -60,8 +77,9 @@
       "title": "桃園活動包場設備｜Switch・戶外電影・卡拉 OK｜Joyforest 揪好森",
       "description": "Joyforest 桃園楊梅活動場地設備：熱氣球室內活動空間提供卡拉 OK、電動麻將、Switch 與 Apple TV；兩片草地皆有戶外廚房及戶外電影。",
       "canonical": "https://joyforest.tw/pages/activity-facilities",
-      "heroImage": "../assets/images/activity-equipment/forest-night-family-pet-party.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/pages-activity-facilities-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/activity-equipment/forest-night-family-pet-party.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-activity-facilities-social-b3a5f6c5d2f6.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/party-event-space/joyforest-indoor-ktv-party-room.jpg",
       "schemaType": [
         "BreadcrumbList",
         "Service",
@@ -75,14 +93,29 @@
       "title": "桃園抓周與週歲派對場地｜整場包場｜Joyforest 揪好森",
       "description": "桃園楊梅森林抓周與週歲派對場地：週一至週四（非國定假日）NT$10,800；週五至週日及國定假日 NT$13,800，20 人內整場包場。",
       "canonical": "https://joyforest.tw/pages/baby-grab",
-      "heroImage": "../assets/images/forest-first-birthday-plan/joyforest-forest-first-birthday-plan-overview.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/pages-baby-grab-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/forest-first-birthday-plan/joyforest-forest-first-birthday-plan-overview.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-baby-grab-social-af953c379e9d.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/forest-first-birthday-plan/baby-first-year-memory-wall.webp",
       "schemaType": [
         "BreadcrumbList",
+        "ImageObject",
         "Service",
         "WebPage"
       ],
       "noindex": false
+    },
+    {
+      "pageFile": "pages/baby-party.html",
+      "route": "/pages/baby-party",
+      "title": "寶寶派對頁已移動｜Joyforest 揪好森",
+      "description": "原寶寶派對頁已整併至抓周與週歲派對，請至新頁查看包場與週歲活動。",
+      "canonical": "https://joyforest.tw/pages/baby-grab",
+      "heroImage": "",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-baby-party-social-cbf853b4d435.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/party/baby-grab-party-03.jpg",
+      "schemaType": [],
+      "noindex": true,
+      "redirect": "/pages/baby-grab"
     },
     {
       "pageFile": "pages/birthday-party.html",
@@ -90,10 +123,12 @@
       "title": "森林生日派對場地｜20 人內整場包場｜Joyforest 揪好森",
       "description": "桃園楊梅森林生日派對包場：週一至週四（非國定假日）NT$10,800；週五至週日及國定假日 NT$13,800，15:00～24:00，適合 20 人內慶生聚會。",
       "canonical": "https://joyforest.tw/pages/birthday-party",
-      "heroImage": "../assets/images/birthday-party-plan/birthday-journey-overview.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/pages-birthday-party-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/birthday-party-plan/birthday-journey-overview.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-birthday-party-social-bda50d1039a0.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/party/party-food-table-01.jpg",
       "schemaType": [
         "BreadcrumbList",
+        "ImageObject",
         "Service",
         "WebPage"
       ],
@@ -105,8 +140,9 @@
       "title": "預約｜Joyforest 揪好森",
       "description": "預約桃園森林活動包場：兩三位好友的小聚到 20 人內派對都歡迎，15:00～24:00 共享室內外空間與豐富設備。",
       "canonical": "https://joyforest.tw/pages/book",
-      "heroImage": "../assets/images/hero/joyforest-forest-venue-aerial.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/pages-book-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/hero/joyforest-forest-venue-aerial.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-book-social-2f024137e8c6.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/activity-equipment/forest-outdoor-private-chef-dinner.webp",
       "schemaType": [
         "BreadcrumbList",
         "Service",
@@ -115,19 +151,45 @@
       "noindex": false
     },
     {
+      "pageFile": "pages/family-party.html",
+      "route": "/pages/family-party",
+      "title": "家庭聚餐頁已移動｜Joyforest 揪好森",
+      "description": "原家庭聚餐與家族聚會頁已整併，請至森林生日派對頁查看目前的聚餐與團聚安排。",
+      "canonical": "https://joyforest.tw/pages/birthday-party",
+      "heroImage": "",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-family-party-social-b6f1febc87c7.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/party/joyforest-family-party-01.jpg",
+      "schemaType": [],
+      "noindex": true,
+      "redirect": "/pages/birthday-party"
+    },
+    {
       "pageFile": "pages/faq.html",
       "route": "/pages/faq",
       "title": "常見問題｜Joyforest 揪好森",
       "description": "Joyforest 活動包場常見問題：週一至週四（非國定假日）NT$10,800；週五至週日及國定假日 NT$13,800，以及時段、空間、設備與檔期說明。",
       "canonical": "https://joyforest.tw/pages/faq",
-      "heroImage": "../assets/images/hero/joyforest-forest-venue-aerial.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/pages-faq-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/hero/joyforest-forest-venue-aerial.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-faq-social-bb7b1004573e.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/activity-equipment/forest-outdoor-cinema-string-lights.webp",
       "schemaType": [
         "BreadcrumbList",
-        "FAQPage",
         "WebPage"
       ],
       "noindex": false
+    },
+    {
+      "pageFile": "pages/forest-first-birthday-stay-plan.html",
+      "route": "/pages/forest-first-birthday-stay-plan",
+      "title": "森林抓周舊頁已移動｜Joyforest 揪好森",
+      "description": "森林週歲小旅行的圖文已整合到抓周與週歲派對頁，可查看十一項活動靈感。",
+      "canonical": "https://joyforest.tw/pages/baby-grab",
+      "heroImage": "",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-forest-first-birthday-stay-plan-social-b2410dfa12e4.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/forest-first-birthday-plan/forest-first-birthday-passport.webp",
+      "schemaType": [],
+      "noindex": true,
+      "redirect": "/pages/baby-grab"
     },
     {
       "pageFile": "pages/forest-night-experience.html",
@@ -135,8 +197,9 @@
       "title": "夜間森林活動｜15:00～24:00 場地方案｜Joyforest 揪好森",
       "description": "Joyforest 夜間森林活動包場：週一至週四（非國定假日）NT$10,800；週五至週日及國定假日 NT$13,800，15:00～24:00，20 人以內。",
       "canonical": "https://joyforest.tw/pages/forest-night-experience",
-      "heroImage": "../assets/images/night/forest-night-light-relax.jpg",
-      "ogImage": "https://joyforest.tw/assets/images/og/pages-forest-night-experience-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/night/forest-night-light-relax.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-forest-night-experience-social-331fc2d1ad75.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/night/forest-night-light-relax.webp",
       "schemaType": [
         "BreadcrumbList",
         "FAQPage",
@@ -151,10 +214,12 @@
       "title": "森林小型婚禮場地｜20 人內整場包場｜Joyforest 揪好森",
       "description": "桃園楊梅森林小型婚禮場地：週一至週四（非國定假日）NT$10,800；週五至週日及國定假日 NT$13,800，適合 20 人內證婚與親友聚餐。",
       "canonical": "https://joyforest.tw/pages/forest-wedding",
-      "heroImage": "../assets/images/forest-wedding-plan/wedding-journey-overview.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/pages-forest-wedding-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/forest-wedding-plan/wedding-journey-overview.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-forest-wedding-social-b5c24de452d3.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/wedding/wedding-bridesmaids-field-01.jpg",
       "schemaType": [
         "BreadcrumbList",
+        "ImageObject",
         "Service",
         "WebPage"
       ],
@@ -166,8 +231,9 @@
       "title": "交通方式｜Joyforest 揪好森",
       "description": "Joyforest 揪好森位於桃園楊梅、鄰近中壢，提供森林活動包場的地址、交通、周邊與地圖資訊。",
       "canonical": "https://joyforest.tw/pages/location",
-      "heroImage": "../assets/images/hero/joyforest-forest-venue-aerial.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/pages-location-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/hero/joyforest-forest-venue-aerial.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-location-social-b2dd1884d158.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/location/location-map.jpg",
       "schemaType": [
         "BreadcrumbList",
         "LocalBusiness",
@@ -178,15 +244,15 @@
     {
       "pageFile": "pages/pet-party-photography.html",
       "route": "/pages/pet-party-photography",
-      "title": "桃園寵物攝影與毛孩派對｜棚拍・草地寫真・森林包場｜Joyforest 揪好森 × 小巴老師",
-      "description": "此服務頁已整併至 Joyforest 揪好森活動包場網站。",
-      "canonical": "https://joyforest.tw/pages/pet-party-photography",
-      "heroImage": "../assets/images/pet-party-photography/hero-pet-party-photography-teepee-joyforest.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/pages-pet-party-photography-social.jpg",
-      "schemaType": [
-        "WebPage"
-      ],
-      "noindex": true
+      "title": "寵物派對攝影頁已移動｜Joyforest 揪好森",
+      "description": "原寵物派對攝影頁已移動，請至毛孩森林聚會頁了解草地、室內空間與活動設備。",
+      "canonical": "https://joyforest.tw/pages/pet-party",
+      "heroImage": "",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-pet-party-photography-social-0f4541c1f647.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/og/pages-pet-party-photography-social.jpg",
+      "schemaType": [],
+      "noindex": true,
+      "redirect": "/pages/pet-party"
     },
     {
       "pageFile": "pages/pet-party.html",
@@ -194,10 +260,12 @@
       "title": "桃園寵物友善聚會場地｜毛孩生日包場｜Joyforest 揪好森",
       "description": "桃園楊梅寵物友善森林聚會場地：週一至週四（非國定假日）NT$10,800；週五至週日及國定假日 NT$13,800，20 人內整場包場。",
       "canonical": "https://joyforest.tw/pages/pet-party",
-      "heroImage": "../assets/images/pet-party-plan/pet-journey-overview.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/pages-pet-party-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/pet-party-plan/pet-journey-overview.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-pet-party-social-a72e0c1de591.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/pet-photography/outdoor-pet-photography-four-dogs-picnic.jpg",
       "schemaType": [
         "BreadcrumbList",
+        "ImageObject",
         "Service",
         "WebPage"
       ],
@@ -206,41 +274,54 @@
     {
       "pageFile": "pages/pet-photography.html",
       "route": "/pages/pet-photography",
-      "title": "寵物攝影｜毛孩寫真・人寵合照・寵物家庭照｜Joyforest 揪好森",
-      "description": "此服務頁已整併至 Joyforest 揪好森活動包場網站。",
-      "canonical": "https://joyforest.tw/pages/pet-photography",
-      "heroImage": "../assets/images/pet-photography/pet-photography-studio-surf-shiba-dogs.jpg",
-      "ogImage": "https://joyforest.tw/assets/images/og/pages-pet-photography-social.jpg",
-      "schemaType": [
-        "WebPage"
-      ],
-      "noindex": true
+      "title": "寵物攝影舊頁已移動｜Joyforest 揪好森",
+      "description": "原寵物攝影頁已整併，請至寵物友善活動頁查看目前的場地資訊。",
+      "canonical": "https://joyforest.tw/pages/pet-party",
+      "heroImage": "",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-pet-photography-social-671dfd17a958.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/og/pages-pet-photography-social.jpg",
+      "schemaType": [],
+      "noindex": true,
+      "redirect": "/pages/pet-party"
     },
     {
       "pageFile": "pages/photography-studio.html",
       "route": "/pages/photography-studio",
-      "title": "攝影棚出租 | 200坪室外實景+室內棚｜揪好森森林系圓頂影像空間",
-      "description": "此服務頁已整併至 Joyforest 揪好森活動包場網站。",
-      "canonical": "https://joyforest.tw/pages/photography-studio",
-      "heroImage": "../assets/images/photography-studio/taoyuan-dome-photography-studio-interior.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/pages-photography-studio-social.jpg",
-      "schemaType": [
-        "WebPage"
-      ],
-      "noindex": true
+      "title": "攝影棚舊頁已移動｜Joyforest 揪好森",
+      "description": "原攝影棚服務頁已移動，請至揪好森首頁查閱最新場地與聯絡資訊。",
+      "canonical": "https://joyforest.tw/",
+      "heroImage": "",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-photography-studio-social-579d7c63db82.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/og/pages-photography-studio-social.jpg",
+      "schemaType": [],
+      "noindex": true,
+      "redirect": "/"
     },
     {
       "pageFile": "pages/portrait-photography.html",
       "route": "/pages/portrait-photography",
-      "title": "寫真攝影｜親子家庭照・閨蜜寫真・個人形象照｜Joyforest 揪好森",
-      "description": "此服務頁已整併至 Joyforest 揪好森活動包場網站。",
-      "canonical": "https://joyforest.tw/pages/portrait-photography",
-      "heroImage": "../assets/images/photography/outdoor-family-photography-balloon-01.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/pages-portrait-photography-social.jpg",
-      "schemaType": [
-        "WebPage"
-      ],
-      "noindex": true
+      "title": "人物寫真舊頁已移動｜Joyforest 揪好森",
+      "description": "原人物寫真頁已移動。現行活動場地與聯絡方式已集中於揪好森首頁。",
+      "canonical": "https://joyforest.tw/",
+      "heroImage": "",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-portrait-photography-social-4a76148f17ca.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/og/pages-portrait-photography-social.jpg",
+      "schemaType": [],
+      "noindex": true,
+      "redirect": "/"
+    },
+    {
+      "pageFile": "pages/private-event.html",
+      "route": "/pages/private-event",
+      "title": "活動包場舊方案已移動｜Joyforest 揪好森",
+      "description": "原活動方案頁已移動。請至小型包場指南查看場地比較，現行揪好森價格以首頁為準。",
+      "canonical": "https://joyforest.tw/seo/private-event-venue",
+      "heroImage": "",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-private-event-social-30869f23a9c8.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/private-event/joyforest-forest-event-package-cover.webp",
+      "schemaType": [],
+      "noindex": true,
+      "redirect": "/seo/private-event-venue"
     },
     {
       "pageFile": "pages/proposal.html",
@@ -248,8 +329,9 @@
       "title": "桃園森林求婚場地｜20 人內整場包場｜Joyforest 揪好森",
       "description": "桃園楊梅森林求婚場地：週一至週四（非國定假日）NT$10,800；週五至週日及國定假日 NT$13,800，適合兩人驚喜或 20 人內親友見證。",
       "canonical": "https://joyforest.tw/pages/proposal",
-      "heroImage": "../assets/images/proposal-plan/proposal-journey-overview.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/pages-proposal-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/proposal-plan/proposal-journey-overview.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-proposal-social-6c2c93242d9c.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/proposal-plan/proposal-ring-moment.webp",
       "schemaType": [
         "BreadcrumbList",
         "ImageObject",
@@ -264,10 +346,28 @@
       "title": "活動場地使用提醒｜桃園森林包場｜Joyforest 揪好森",
       "description": "Joyforest 桃園森林活動包場的貼心使用提醒：價格、時段、20 人內、停車空間、設備與夜晚活動節奏一次看懂。",
       "canonical": "https://joyforest.tw/pages/rules",
-      "heroImage": "../assets/images/hero/joyforest-forest-venue-aerial.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/pages-rules-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/hero/joyforest-forest-venue-aerial.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-rules-social-95722297c876.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/hero/forest-party-table-setup.webp",
       "schemaType": [
         "BreadcrumbList",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "pages/stories.html",
+      "route": "/pages/stories",
+      "title": "森林故事｜真實活動、攝影與聚會分享｜Joyforest 揪好森",
+      "description": "從真實客戶與合作創作者的照片、影片，看桃園楊梅森林場地如何安排戶外電影、烤肉、營火、親子、寵物、攝影與團體活動。",
+      "canonical": "https://joyforest.tw/pages/stories",
+      "heroImage": "",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-stories-social-7ca5e49d0d8d.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/party-event-space/taoyuan-yangmei-balloon-tent-aerial-twin-dome-exclusive-grass.jpg",
+      "schemaType": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "ImageObject",
         "WebPage"
       ],
       "noindex": false
@@ -278,8 +378,9 @@
       "title": "品牌活動・工作坊｜Joyforest 揪好森",
       "description": "桃園楊梅約 200 坪森林系活動場地，適合品牌聚會、課程、工作坊與小型企業活動。",
       "canonical": "https://joyforest.tw/pages/workshop-event",
-      "heroImage": "../assets/images/hero/joyforest-forest-venue-aerial.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/pages-workshop-event-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/hero/joyforest-forest-venue-aerial.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-workshop-event-social-ba4e77b8fd2c.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/party/outdoor-party-table-01.webp",
       "schemaType": [
         "BreadcrumbList",
         "FAQPage",
@@ -289,17 +390,32 @@
       "noindex": false
     },
     {
+      "pageFile": "reviews/index.html",
+      "route": "/reviews/",
+      "title": "舊版客戶推薦頁已移動｜Joyforest 揪好森",
+      "description": "舊版客戶推薦頁已移動至揪好森首頁，請從首頁查看現行服務與森林故事。",
+      "canonical": "https://joyforest.tw/",
+      "heroImage": "",
+      "ogImage": "https://joyforest.tw/assets/images/og/reviews-social-571928734cfc.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/party/joyforest-birthday-party-food-table-real-scene.webp",
+      "schemaType": [],
+      "noindex": true,
+      "redirect": "/"
+    },
+    {
       "pageFile": "seo/forest-party-venue.html",
       "route": "/seo/forest-party-venue",
       "title": "森林派對場地怎麼選？全台清單與價位分析｜Joyforest 揪好森",
       "description": "森林系派對包場強調氛圍與生活感：草地、樹木、佈景，適合小型慶祝與紀錄。專家整理森林派對場地清單與選場建議。",
       "canonical": "https://joyforest.tw/seo/forest-party-venue",
-      "heroImage": "../assets/images/seo/forest-party-venue/forest-party-venue-guide-hero.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/seo-forest-party-venue-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/seo/forest-party-venue/forest-party-venue-guide-hero.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/seo-forest-party-venue-social-391c1ba5c8ff.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/seo/forest-party-venue/forest-party-venue-guide-hero.webp",
       "schemaType": [
         "Article",
         "BreadcrumbList",
         "FAQPage",
+        "ImageObject",
         "WebPage"
       ],
       "noindex": false
@@ -310,12 +426,14 @@
       "title": "戶外生日派對怎麼辦？場地類型與價位分析｜Joyforest 揪好森",
       "description": "戶外生日派對在森林系場景更放鬆：拍照好看、互動自然，適合 20 人內。專家整理戶外生日派對場地類型與選場建議。",
       "canonical": "https://joyforest.tw/seo/outdoor-birthday-party",
-      "heroImage": "../assets/images/seo/outdoor-birthday-party/outdoor-birthday-party-guide-hero.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/seo-outdoor-birthday-party-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/seo/outdoor-birthday-party/outdoor-birthday-party-guide-hero.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/seo-outdoor-birthday-party-social-dad9758fe8a9.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/seo/outdoor-birthday-party/outdoor-birthday-party-guide-hero.webp",
       "schemaType": [
         "Article",
         "BreadcrumbList",
         "FAQPage",
+        "ImageObject",
         "WebPage"
       ],
       "noindex": false
@@ -326,12 +444,14 @@
       "title": "寵物生日派對怎麼辦？場地類型與方案分析｜Joyforest 揪好森",
       "description": "毛孩生日派對場地怎麼選？整理草地活動、室內休息、寵物家庭聚會與包場方案。",
       "canonical": "https://joyforest.tw/seo/pet-birthday",
-      "heroImage": "../assets/images/seo/pet-birthday/pet-birthday-party-guide-hero.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/seo-pet-birthday-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/seo/pet-birthday/pet-birthday-party-guide-hero.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/seo-pet-birthday-social-b7bdf5d3d247.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/seo/pet-birthday/pet-birthday-party-guide-hero.webp",
       "schemaType": [
         "Article",
         "BreadcrumbList",
         "FAQPage",
+        "ImageObject",
         "WebPage"
       ],
       "noindex": false
@@ -342,12 +462,14 @@
       "title": "小型包場場地怎麼選？類型與價位分析｜Joyforest 揪好森",
       "description": "私人活動包場適合不想被打擾的你：單組預約、自主安排，留下真實互動畫面。專家整理小型包場場地類型與選場建議。",
       "canonical": "https://joyforest.tw/seo/private-event-venue",
-      "heroImage": "../assets/images/seo/private-event-venue/private-event-venue-guide-hero.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/seo-private-event-venue-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/seo/private-event-venue/private-event-venue-guide-hero.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/seo-private-event-venue-social-2252fec9e622.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/seo/private-event-venue/private-event-venue-guide-hero.webp",
       "schemaType": [
         "Article",
         "BreadcrumbList",
         "FAQPage",
+        "ImageObject",
         "WebPage"
       ],
       "noindex": false
@@ -355,14 +477,16 @@
     {
       "pageFile": "seo/taiwan-private-event-venues.html",
       "route": "/seo/taiwan-private-event-venues",
-      "title": "全台包場與戶外活動場地資料庫｜40+間場地、公開價格與設施比較｜Joyforest",
+      "title": "全台包場與戶外活動場地資料庫｜40+間場地、公開價格與設施比較｜Joyforest 揪好森",
       "description": "整理全台40多間具名包場、戶外婚禮、草地派對與活動場地，依業者原始計價單位標示場租、時段價、每人餐價、10人桌價與低消，並附官方資料與近期評論入口。",
       "canonical": "https://joyforest.tw/seo/taiwan-private-event-venues",
-      "heroImage": "../assets/images/seo/private-event-venue/private-event-venue-guide-hero.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/seo-taiwan-private-event-venues-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/seo/private-event-venue/private-event-venue-guide-hero.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/seo-taiwan-private-event-venues-social-30a348c70906.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/photography/joyforest-aerial-forest-dome-photo-venue-01.webp",
       "schemaType": [
         "Article",
         "BreadcrumbList",
+        "ImageObject",
         "WebPage"
       ],
       "noindex": false
@@ -373,12 +497,14 @@
       "title": "桃園抓周場地怎麼選？周歲派對、森林系包場與價位分析｜Joyforest 揪好森",
       "description": "抓周派對在森林系空間進行：儀式、全家福與生活感互動一次完成。專家整理桃園抓周場地與價位比較。",
       "canonical": "https://joyforest.tw/seo/taoyuan-baby-grab",
-      "heroImage": "../assets/images/seo/taoyuan-baby-grab/taoyuan-baby-grab-guide-hero.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/seo-taoyuan-baby-grab-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/seo/taoyuan-baby-grab/taoyuan-baby-grab-guide-hero.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/seo-taoyuan-baby-grab-social-70e7b2cea741.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/seo/taoyuan-baby-grab/taoyuan-baby-grab-guide-hero.webp",
       "schemaType": [
         "Article",
         "BreadcrumbList",
         "FAQPage",
+        "ImageObject",
         "WebPage"
       ],
       "noindex": false
@@ -389,12 +515,14 @@
       "title": "桃園派對包場怎麼選？生日派對、小型聚會與包場場地比較｜Joyforest 揪好森",
       "description": "桃園派對包場與小型聚會場地怎麼選？整理生日派對、抓周、家庭聚會、朋友慶生與森林系包場空間的場地比較、價位區間與預約注意事項。",
       "canonical": "https://joyforest.tw/seo/taoyuan-party-venue",
-      "heroImage": "../assets/images/seo/taoyuan-party-venue/taoyuan-party-venue-guide-hero.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/seo-taoyuan-party-venue-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/seo/taoyuan-party-venue/taoyuan-party-venue-guide-hero.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/seo-taoyuan-party-venue-social-7c381f2d0b72.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/seo/taoyuan-party-venue/taoyuan-party-venue-guide-hero.webp",
       "schemaType": [
         "Article",
         "BreadcrumbList",
         "FAQPage",
+        "ImageObject",
         "WebPage"
       ],
       "noindex": false
@@ -405,12 +533,14 @@
       "title": "桃園寵物友善場地怎麼選？清單與方案分析｜Joyforest 揪好森",
       "description": "桃園寵物友善場地與價位比較，適合毛孩生日、同好小聚與親子毛孩家庭日。",
       "canonical": "https://joyforest.tw/seo/taoyuan-pet-friendly",
-      "heroImage": "../assets/images/seo/taoyuan-pet-friendly/taoyuan-pet-friendly-guide-hero.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/seo-taoyuan-pet-friendly-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/seo/taoyuan-pet-friendly/taoyuan-pet-friendly-guide-hero.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/seo-taoyuan-pet-friendly-social-065de48f2b7b.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/seo/taoyuan-pet-friendly/taoyuan-pet-friendly-guide-hero.webp",
       "schemaType": [
         "Article",
         "BreadcrumbList",
         "FAQPage",
+        "ImageObject",
         "WebPage"
       ],
       "noindex": false
@@ -418,15 +548,15 @@
     {
       "pageFile": "seo/taoyuan-photo-location.html",
       "route": "/seo/taoyuan-photo-location",
-      "title": "桃園森林系攝影場地怎麼選？類型與價位分析｜Joyforest 揪好森",
-      "description": "此服務頁已整併至 Joyforest 揪好森活動包場網站。",
-      "canonical": "https://joyforest.tw/seo/taoyuan-photo-location",
-      "heroImage": "../assets/images/seo/taoyuan-photo-location/taoyuan-photo-location-guide-hero.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/seo-taoyuan-photo-location-social.jpg",
-      "schemaType": [
-        "WebPage"
-      ],
-      "noindex": true
+      "title": "桃園拍攝場地舊指南已移動｜Joyforest 揪好森",
+      "description": "原桃園拍攝場地指南已移動，請至揪好森首頁查看現行場地、活動與聯絡資訊。",
+      "canonical": "https://joyforest.tw/",
+      "heroImage": "",
+      "ogImage": "https://joyforest.tw/assets/images/og/seo-taoyuan-photo-location-social-fb9dca4d7e4c.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/og/seo-taoyuan-photo-location-social.jpg",
+      "schemaType": [],
+      "noindex": true,
+      "redirect": "/"
     },
     {
       "pageFile": "seo/taoyuan-proposal.html",
@@ -434,12 +564,167 @@
       "title": "桃園求婚場地怎麼選？森林系求婚、包場佈置與價位分析｜Joyforest 揪好森",
       "description": "桃園求婚場地推薦與選場建議，整理森林系求婚場地、餐廳包廂、戶外草地、包場佈置、親友見證與活動流程。",
       "canonical": "https://joyforest.tw/seo/taoyuan-proposal",
-      "heroImage": "../assets/images/seo/taoyuan-proposal/taoyuan-proposal-guide-hero.webp",
-      "ogImage": "https://joyforest.tw/assets/images/og/seo-taoyuan-proposal-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/seo/taoyuan-proposal/taoyuan-proposal-guide-hero.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/seo-taoyuan-proposal-social-fa3762e2a0c4.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/seo/taoyuan-proposal/taoyuan-proposal-guide-hero.webp",
       "schemaType": [
         "Article",
         "BreadcrumbList",
         "FAQPage",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/balloon-birthday-forest-family-portraits/index.html",
+      "route": "/stories/balloon-birthday-forest-family-portraits/",
+      "title": "把生日過成一段森林記憶｜氣球、兔兔與親子家庭寫真｜森林故事｜Joyforest 揪好森",
+      "description": "藍色親子穿搭、黃綠氣球、森林甜點桌與夜間營火，串起從草地遊戲到生日合照的家庭寫真，也留下媽媽自然的個人形象照。",
+      "canonical": "https://joyforest.tw/stories/balloon-birthday-forest-family-portraits/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/balloon-birthday-forest-family-portraits/forest-story-cover.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-balloon-birthday-forest-family-portraits-social-9c824d784687.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/balloon-birthday-forest-family-portraits/forest-story-cover.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/couple-acoustic-lawn-date/index.html",
+      "route": "/stories/couple-acoustic-lawn-date/",
+      "title": "情侶草地彈唱約會｜森林裡的兩人小型音樂會｜森林故事｜Joyforest 揪好森",
+      "description": "一把木吉他、兩張露營椅與一片草地，把午後變成情侶自己的自然系音樂約會。",
+      "canonical": "https://joyforest.tw/stories/couple-acoustic-lawn-date/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/couple-acoustic-lawn-date/cover-v2.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-couple-acoustic-lawn-date-social-98b1abe10316.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/couple-acoustic-lawn-date/cover-v2.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/couple-forest-bbq-date/index.html",
+      "route": "/stories/couple-forest-bbq-date/",
+      "title": "情侶森林烤肉約會｜兩個人的草地料理時光｜森林故事｜Joyforest 揪好森",
+      "description": "情侶在森林草地與戶外料理區慢慢準備烤肉，享受不被大型人潮打斷的兩人約會。",
+      "canonical": "https://joyforest.tw/stories/couple-forest-bbq-date/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/couple-forest-bbq-date/cover-v2.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-couple-forest-bbq-date-social-62e457a6330f.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/couple-forest-bbq-date/cover-v2.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/dome-family-photo-studio/index.html",
+      "route": "/stories/dome-family-photo-studio/",
+      "title": "圓頂空間變身自然光親子攝影棚｜桃園家庭場地租借｜森林故事｜Joyforest 揪好森",
+      "description": "攝影師架設純白背景並利用自然光，拍攝親子互動、家庭合照與孩子的動態表情。",
+      "canonical": "https://joyforest.tw/stories/dome-family-photo-studio/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/dome-family-photo-studio/cover-v2.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-dome-family-photo-studio-social-77d23fc61cf9.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/dome-family-photo-studio/cover-v2.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/family-craft-campfire-movie-night/index.html",
+      "route": "/stories/family-craft-campfire-movie-night/",
+      "title": "親子手作、營火與戶外電影夜｜桃園家庭包場活動｜森林故事｜Joyforest 揪好森",
+      "description": "親子家庭從手作與草地活動一路玩到營火、戶外投影與夜間合照。",
+      "canonical": "https://joyforest.tw/stories/family-craft-campfire-movie-night/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/family-craft-campfire-movie-night/cover-v2.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-family-craft-campfire-movie-night-social-d0fc133bbb3b.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/family-craft-campfire-movie-night/cover-v2.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/family-forest-venue-walk/index.html",
+      "route": "/stories/family-forest-venue-walk/",
+      "title": "一家七口走訪森林活動場地｜草地、步道與包場動線｜森林故事｜Joyforest 揪好森",
+      "description": "跟著家庭成員沿木棧道走進森林草地，實際感受活動區、坡道與不同空間之間的距離。",
+      "canonical": "https://joyforest.tw/stories/family-forest-venue-walk/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/family-forest-venue-walk/cover-v2.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-family-forest-venue-walk-social-cd7e5b8a6ebc.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/family-forest-venue-walk/cover-v2.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/family-white-dog-forest-photo-day/index.html",
+      "route": "/stories/family-white-dog-forest-photo-day/",
+      "title": "全家福裡一定要有牠｜白狗狗、孩子與森林家庭寫真｜森林故事｜Joyforest 揪好森",
+      "description": "小女孩、家人與白狗狗沿著森林木棧道和草地拍攝，從親子、祖孫合照到毛孩獨照，留下全家一起參與的自然外拍故事。",
+      "canonical": "https://joyforest.tw/stories/family-white-dog-forest-photo-day/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/family-white-dog-forest-photo-day/forest-story-cover.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-family-white-dog-forest-photo-day-social-61095193a8a8.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/family-white-dog-forest-photo-day/forest-story-cover.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/forest-bbq-equipment-story/index.html",
+      "route": "/stories/forest-bbq-equipment-story/",
+      "title": "森林聚餐設備升級｜大型美式烤肉爐完成組裝｜森林故事｜Joyforest 揪好森",
+      "description": "大型美式烤肉爐在森林草地完成組裝，提供團體烤肉、家庭聚餐與活動料理更多彈性。",
+      "canonical": "https://joyforest.tw/stories/forest-bbq-equipment-story/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/forest-bbq-equipment-story/cover-v2.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-forest-bbq-equipment-story-social-b6b133ce04b4.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/forest-bbq-equipment-story/cover-v2.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/forest-family-photography-session/index.html",
+      "route": "/stories/forest-family-photography-session/",
+      "title": "森林草地親子全家福｜桃園戶外家庭攝影｜森林故事｜Joyforest 揪好森",
+      "description": "一家人在森林、泡泡與草地之間自然互動，讓親子全家福不只是一張排好姿勢的合照。",
+      "canonical": "https://joyforest.tw/stories/forest-family-photography-session/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/forest-family-photography-session/cover-v2.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-forest-family-photography-session-social-5e6c78cca6bf.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/forest-family-photography-session/cover-v2.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
         "WebPage"
       ],
       "noindex": false
@@ -447,14 +732,135 @@
     {
       "pageFile": "stories/forest-proposal-ohana-surprise.html",
       "route": "/stories/forest-proposal-ohana-surprise",
-      "title": "一群朋友把森林變成 Ohana｜Joyforest 真實驚喜求婚紀錄｜森林故事",
+      "title": "一群朋友把森林變成 Ohana｜Joyforest 真實驚喜求婚紀錄｜森林故事｜Joyforest 揪好森",
       "description": "真實發生在 Joyforest 揪好森的森林求婚：親友提前抵達佈置氣球、紅毯、Ohana 背板與夜間投影，陪伴一對情侶完成驚喜求婚、交換戒指與全體慶祝。",
       "canonical": "https://joyforest.tw/stories/forest-proposal-ohana-surprise",
-      "heroImage": "",
-      "ogImage": "https://joyforest.tw/assets/images/og/stories-forest-proposal-ohana-surprise-social.jpg",
+      "heroImage": "https://joyforest.tw/assets/images/stories/forest-proposal-ohana-surprise/hero-proposal-stitch-ohana-ceremony-joyforest.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-forest-proposal-ohana-surprise-social-d2ec09c7d040.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/stories/forest-proposal-ohana-surprise/hero-proposal-stitch-ohana-ceremony-joyforest.webp",
       "schemaType": [
         "Article",
         "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/four-dogs-forest-picnic-portraits/index.html",
+      "route": "/stories/four-dogs-forest-picnic-portraits/",
+      "title": "四隻狗狗的森林野餐日｜大型犬也能一起入鏡的寵物寫真｜森林故事｜Joyforest 揪好森",
+      "description": "哈士奇、黃金獵犬、伯恩山犬與白色長毛犬一起走進森林草地，從野餐佈景、風車合照到木棧道散步，留下四犬家庭的寵物攝影紀錄。",
+      "canonical": "https://joyforest.tw/stories/four-dogs-forest-picnic-portraits/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/four-dogs-forest-picnic-portraits/forest-story-cover.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-four-dogs-forest-picnic-portraits-social-b9d697a8c4a8.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/four-dogs-forest-picnic-portraits/forest-story-cover.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/four-pomeranians-forest-lawn-playdate/index.html",
+      "route": "/stories/four-pomeranians-forest-lawn-playdate/",
+      "title": "四隻博美的森林草地遊戲日｜桃園多犬家庭包場｜森林故事｜Joyforest 揪好森",
+      "description": "四隻博美在私人草地、坡道與森林木棧道自在探索，呈現多犬家庭需要的戶外活動範圍。",
+      "canonical": "https://joyforest.tw/stories/four-pomeranians-forest-lawn-playdate/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/four-pomeranians-forest-lawn-playdate/cover-v2.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-four-pomeranians-forest-lawn-playdate-social-783116abb56f.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/four-pomeranians-forest-lawn-playdate/cover-v2.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/friends-movie-light-painting-party/index.html",
+      "route": "/stories/friends-movie-light-painting-party/",
+      "title": "好友電影夜與仙女棒光繪派對｜桃園森林夜間聚會｜森林故事｜Joyforest 揪好森",
+      "description": "好友先看投影電影，再到夜間草地玩仙女棒與長曝光光繪，留下有燈光也有互動的派對紀錄。",
+      "canonical": "https://joyforest.tw/stories/friends-movie-light-painting-party/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/friends-movie-light-painting-party/cover-v2.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-friends-movie-light-painting-party-social-31fc89b94d59.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/friends-movie-light-painting-party/cover-v2.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/friends-movie-night-breakfast-party/index.html",
+      "route": "/stories/friends-movie-night-breakfast-party/",
+      "title": "好友電影夜與手作早餐｜桃園森林包場聚會｜森林故事｜Joyforest 揪好森",
+      "description": "一群好友先拍團體照、一起看投影電影，再動手完成早餐點心，讓聚會有看、有吃也有共同參與。",
+      "canonical": "https://joyforest.tw/stories/friends-movie-night-breakfast-party/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/friends-movie-night-breakfast-party/cover-v2.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-friends-movie-night-breakfast-party-social-b58ac065433f.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/friends-movie-night-breakfast-party/cover-v2.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/friends-pets-hotpot-forest-party/index.html",
+      "route": "/stories/friends-pets-hotpot-forest-party/",
+      "title": "好友帶毛孩吃火鍋與烤肉｜桃園寵物友善森林聚會｜森林故事｜Joyforest 揪好森",
+      "description": "朋友與毛孩圍坐戶外餐桌，一邊吃火鍋、烤肉，一邊享受森林燈光與自在聊天的聚會節奏。",
+      "canonical": "https://joyforest.tw/stories/friends-pets-hotpot-forest-party/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/friends-pets-hotpot-forest-party/cover-v2.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-friends-pets-hotpot-forest-party-social-b896c997faf2.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/friends-pets-hotpot-forest-party/cover-v2.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/friends-pets-lawn-gathering/index.html",
+      "route": "/stories/friends-pets-lawn-gathering/",
+      "title": "朋友與毛孩的森林草地聚會｜寵物友善包場活動｜森林故事｜Joyforest 揪好森",
+      "description": "朋友和數隻毛孩在森林草地散步、追逐與互動，留下人與寵物都能自在參與的聚會紀錄。",
+      "canonical": "https://joyforest.tw/stories/friends-pets-lawn-gathering/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/friends-pets-lawn-gathering/cover-v2.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-friends-pets-lawn-gathering-social-ed9805657a79.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/friends-pets-lawn-gathering/cover-v2.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/girls-forest-portrait-party/index.html",
+      "route": "/stories/girls-forest-portrait-party/",
+      "title": "女孩森林草地寫真｜好友包場活動的自然拍攝場景｜森林故事｜Joyforest 揪好森",
+      "description": "女孩在綠色草地、芒草與圓頂建築前自然走動，完成不用另外搭景的森林系個人寫真。",
+      "canonical": "https://joyforest.tw/stories/girls-forest-portrait-party/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/girls-forest-portrait-party/cover-v2.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-girls-forest-portrait-party-social-d01e739e474b.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/girls-forest-portrait-party/cover-v2.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
         "WebPage"
       ],
       "noindex": false
@@ -462,34 +868,135 @@
     {
       "pageFile": "stories/index.html",
       "route": "/stories/",
-      "title": "森林故事｜Joyforest 揪好森真實活動案例",
-      "description": "Joyforest 揪好森森林故事，收錄真實活動與客戶案例。第一篇為史迪奇 Ohana 主題森林驚喜求婚。",
-      "canonical": "https://joyforest.tw/stories/",
+      "title": "森林故事舊列表已移動｜Joyforest 揪好森",
+      "description": "舊版森林故事列表已移動至完整故事總覽，收錄親子、毛孩、求婚與戶外活動案例。",
+      "canonical": "https://joyforest.tw/pages/stories",
       "heroImage": "",
-      "ogImage": "https://joyforest.tw/assets/images/og/stories-social.jpg",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-social-35bd66d00892.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/party-event-space/joyforest-forest-aerial-view.jpg",
+      "schemaType": [],
+      "noindex": true,
+      "redirect": "/pages/stories"
+    },
+    {
+      "pageFile": "stories/mid-autumn-forest-bbq-gathering/index.html",
+      "route": "/stories/mid-autumn-forest-bbq-gathering/",
+      "title": "中秋夜的森林烤肉時光｜戶外燈串與美式烤肉爐｜森林故事｜Joyforest 揪好森",
+      "description": "在森林燈串下準備烤肉，把中秋節的儀式感放進戶外料理與慢慢聊天的夜晚。",
+      "canonical": "https://joyforest.tw/stories/mid-autumn-forest-bbq-gathering/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/mid-autumn-forest-bbq-gathering/cover-v2.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-mid-autumn-forest-bbq-gathering-social-2f5eea2ccd4c.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/mid-autumn-forest-bbq-gathering/cover-v2.webp",
       "schemaType": [
+        "Article",
         "BreadcrumbList",
+        "ImageObject",
         "WebPage"
       ],
       "noindex": false
     },
     {
-      "pageFile": "404.html",
-      "route": "/404",
-      "title": "找不到頁面｜Joyforest 揪好森",
-      "description": "你要找的頁面不存在，請回到 Joyforest 揪好森首頁或查看活動設備、檔期與預約資訊。",
-      "canonical": "",
-      "heroImage": "",
-      "ogImage": "",
+      "pageFile": "stories/pets-studio-forest-family-portraits/index.html",
+      "route": "/stories/pets-studio-forest-family-portraits/",
+      "title": "把毛孩也放進全家福｜貓狗棚拍與森林草地寵物寫真｜森林故事｜Joyforest 揪好森",
+      "description": "從暖色背景棚拍，到白色圍籬旁的草地外拍，記錄博美、吉娃娃與貓咪和家人靠近的模樣，看看桃園楊梅揪好森如何拍出不同個性的毛小孩寫真。",
+      "canonical": "https://joyforest.tw/stories/pets-studio-forest-family-portraits/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/pets-studio-forest-family-portraits/forest-story-cover.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-pets-studio-forest-family-portraits-social-0dedc278da09.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/pets-studio-forest-family-portraits/forest-story-cover.webp",
       "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
         "WebPage"
       ],
-      "noindex": true
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/rainy-day-white-studio-three-generation-family/index.html",
+      "route": "/stories/rainy-day-white-studio-three-generation-family/",
+      "title": "雨天也有全家的好表情｜白背景棚拍與三代家庭寫真｜森林故事｜Joyforest 揪好森",
+      "description": "天氣不好，把拍攝留在室內白背景：生日氣球、同款上衣、祖孫互動與兩個小家庭的合照，記錄三代一起笑的家庭寫真。",
+      "canonical": "https://joyforest.tw/stories/rainy-day-white-studio-three-generation-family/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/rainy-day-white-studio-three-generation-family/forest-story-cover.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-rainy-day-white-studio-three-generation-family-social-917eaa78c567.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/rainy-day-white-studio-three-generation-family/forest-story-cover.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/two-families-forest-activity-day/index.html",
+      "route": "/stories/two-families-forest-activity-day/",
+      "title": "兩個家庭的森林相聚｜從自然家庭照到草地泡泡親子寫真｜森林故事｜Joyforest 揪好森",
+      "description": "兩個家庭在森林草地吹泡泡、陪孩子跑跳，從圓頂外觀前的全家福到營火互動，留下充滿笑容的桃園楊梅親子外拍紀錄。",
+      "canonical": "https://joyforest.tw/stories/two-families-forest-activity-day/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/two-families-forest-activity-day/forest-story-cover.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-two-families-forest-activity-day-social-2f765275f0d8.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/two-families-forest-activity-day/forest-story-cover.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/white-backdrop-family-photography/index.html",
+      "route": "/stories/white-backdrop-family-photography/",
+      "title": "純白背景親子家庭攝影｜簡潔棚拍與草地動態照｜森林故事｜Joyforest 揪好森",
+      "description": "以純白背景完成乾淨的家庭合照，再到戶外草地捕捉孩子跑向鏡頭的動態瞬間。",
+      "canonical": "https://joyforest.tw/stories/white-backdrop-family-photography/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/white-backdrop-family-photography/cover-v2.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-white-backdrop-family-photography-social-4882902fa105.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/white-backdrop-family-photography/cover-v2.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/woman-dog-forest-portrait/index.html",
+      "route": "/stories/woman-dog-forest-portrait/",
+      "title": "女孩與狗狗的森林花牆寫真｜桃園寵物友善攝影場景｜森林故事｜Joyforest 揪好森",
+      "description": "女孩穿白色洋裝抱著狗狗，在森林花牆與戶外餐桌旁留下自然又有辨識度的合照。",
+      "canonical": "https://joyforest.tw/stories/woman-dog-forest-portrait/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/woman-dog-forest-portrait/cover-v2.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-woman-dog-forest-portrait-social-85c65e2d62b1.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/woman-dog-forest-portrait/cover-v2.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
+      "pageFile": "stories/xinyue-forest-team-building-event/index.html",
+      "route": "/stories/xinyue-forest-team-building-event/",
+      "title": "昕閱森林英語的包場團隊活動｜攝影課、英文尋寶與戶外電影｜森林故事｜Joyforest 揪好森",
+      "description": "英語教室團隊把攝影課、森林尋寶、拼字遊戲、泡泡、烤肉與夜間活動串成一整天。",
+      "canonical": "https://joyforest.tw/stories/xinyue-forest-team-building-event/",
+      "heroImage": "https://joyforest.tw/assets/media/stories/xinyue-forest-team-building-event/cover-v2.webp",
+      "ogImage": "https://joyforest.tw/assets/images/og/stories-xinyue-forest-team-building-event-social-e64ce3e59dc0.jpg",
+      "ogSource": "https://joyforest.tw/assets/media/stories/xinyue-forest-team-building-event/cover-v2.webp",
+      "schemaType": [
+        "Article",
+        "BreadcrumbList",
+        "ImageObject",
+        "WebPage"
+      ],
+      "noindex": false
     }
   ],
-  "maintenance": {
-    "rule": "修改頁面 SEO 後，執行 node scripts/validate-site.mjs site 檢查 HTML 與 seo-map.json 是否一致。",
-    "ogImage": "每頁必須使用專屬檔名，優先以該頁 hero 或最具代表性的照片裁切。",
-    "noindex": "測試、草稿、感謝與錯誤頁設為 true，並從 sitemap.xml 排除。"
-  }
+  "maintenance": "See SEO_MAINTENANCE.md"
 }

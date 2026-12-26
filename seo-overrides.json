@@ -1,0 +1,124 @@
+{
+  "/404": {
+    "ogSource": "/assets/images/hero/joyforest-forest-venue-logo.png",
+    "ogAlt": "Joyforest 揪好森品牌標誌",
+    "contain": true
+  },
+  "/pages/about": {
+    "ogSource": "/assets/images/photography/joyforest-aerial-grass-photo-zone-campsite-01.webp",
+    "ogAlt": "揪好森桃園楊梅森林草地與室內活動空間空拍"
+  },
+  "/pages/activity-facilities": {
+    "ogSource": "/assets/images/party-event-space/joyforest-indoor-ktv-party-room.jpg",
+    "ogAlt": "揪好森室內活動空間與卡拉 OK 娛樂設備"
+  },
+  "/pages/baby-grab": {
+    "ogSource": "/assets/images/forest-first-birthday-plan/baby-first-year-memory-wall.webp",
+    "ogAlt": "以揪好森場地為基礎製作的週歲回憶牆與親子活動情境示意"
+  },
+  "/pages/baby-party": {
+    "title": "寶寶派對頁已移動｜Joyforest 揪好森",
+    "description": "原寶寶派對頁已整併至抓周與週歲派對，請至新頁查看包場與週歲活動。",
+    "ogSource": "/assets/images/party/baby-grab-party-03.jpg"
+  },
+  "/pages/birthday-party": {
+    "ogSource": "/assets/images/party/party-food-table-01.jpg",
+    "ogAlt": "揪好森森林生日派對的戶外聚餐桌"
+  },
+  "/pages/book": {
+    "ogSource": "/assets/images/activity-equipment/forest-outdoor-private-chef-dinner.webp",
+    "ogAlt": "森林場地的戶外聚餐與燈串布置"
+  },
+  "/pages/family-party": {
+    "title": "家庭聚餐頁已移動｜Joyforest 揪好森",
+    "description": "原家庭聚餐與家族聚會頁已整併，請至森林生日派對頁查看目前的聚餐與團聚安排。",
+    "ogSource": "/assets/images/party/joyforest-family-party-01.jpg"
+  },
+  "/pages/faq": {
+    "ogSource": "/assets/images/activity-equipment/forest-outdoor-cinema-string-lights.webp",
+    "ogAlt": "草地燈串下的戶外電影布幕與森林活動空間"
+  },
+  "/pages/forest-first-birthday-stay-plan": {
+    "title": "森林抓周舊頁已移動｜Joyforest 揪好森",
+    "description": "森林週歲小旅行的圖文已整合到抓周與週歲派對頁，可查看十一項活動靈感。",
+    "ogSource": "/assets/images/forest-first-birthday-plan/forest-first-birthday-passport.webp",
+    "ogAlt": "森林週歲護照與活動印章情境示意"
+  },
+  "/pages/forest-wedding": {
+    "ogSource": "/assets/images/wedding/wedding-bridesmaids-field-01.jpg",
+    "ogAlt": "揪好森森林草地的小型戶外婚禮與賓客配置"
+  },
+  "/pages/location": {
+    "ogSource": "/assets/images/location/location-map.jpg",
+    "ogAlt": "揪好森活動場地位置與交通示意",
+    "contain": true
+  },
+  "/pages/pet-party": {
+    "ogSource": "/assets/images/pet-photography/outdoor-pet-photography-four-dogs-picnic.jpg",
+    "ogAlt": "四隻毛孩在揪好森戶外草地參加野餐聚會"
+  },
+  "/pages/pet-party-photography": {
+    "title": "寵物派對攝影頁已移動｜Joyforest 揪好森",
+    "description": "原寵物派對攝影頁已移動，請至毛孩森林聚會頁了解草地、室內空間與活動設備。",
+    "ogSource": "/assets/images/og/pages-pet-party-photography-social.jpg"
+  },
+  "/pages/pet-photography": {
+    "title": "寵物攝影舊頁已移動｜Joyforest 揪好森",
+    "description": "原寵物攝影頁已整併，請至寵物友善活動頁查看目前的場地資訊。",
+    "ogSource": "/assets/images/og/pages-pet-photography-social.jpg"
+  },
+  "/pages/photography-studio": {
+    "title": "攝影棚舊頁已移動｜Joyforest 揪好森",
+    "description": "原攝影棚服務頁已移動，請至揪好森首頁查閱最新場地與聯絡資訊。",
+    "ogSource": "/assets/images/og/pages-photography-studio-social.jpg"
+  },
+  "/pages/portrait-photography": {
+    "title": "人物寫真舊頁已移動｜Joyforest 揪好森",
+    "description": "原人物寫真頁已移動。現行活動場地與聯絡方式已集中於揪好森首頁。",
+    "ogSource": "/assets/images/og/pages-portrait-photography-social.jpg"
+  },
+  "/pages/private-event": {
+    "title": "活動包場舊方案已移動｜Joyforest 揪好森",
+    "description": "原活動方案頁已移動。請至小型包場指南查看場地比較，現行揪好森價格以首頁為準。",
+    "ogSource": "/assets/images/private-event/joyforest-forest-event-package-cover.webp"
+  },
+  "/pages/proposal": {
+    "ogSource": "/assets/images/proposal-plan/proposal-ring-moment.webp",
+    "ogAlt": "以揪好森森林場地為基礎的草地求婚情境示意"
+  },
+  "/pages/rules": {
+    "ogSource": "/assets/images/hero/forest-party-table-setup.webp",
+    "ogAlt": "揪好森森林草地的聚餐桌椅與活動配置"
+  },
+  "/pages/stories": {
+    "ogSource": "/assets/images/party-event-space/taoyuan-yangmei-balloon-tent-aerial-twin-dome-exclusive-grass.jpg",
+    "ogAlt": "揪好森森林故事收錄的桃園楊梅場地空拍"
+  },
+  "/pages/workshop-event": {
+    "ogSource": "/assets/images/party/outdoor-party-table-01.webp",
+    "ogAlt": "森林場地的戶外交流活動與工作坊桌面"
+  },
+  "/reviews/": {
+    "title": "舊版客戶推薦頁已移動｜Joyforest 揪好森",
+    "description": "舊版客戶推薦頁已移動至揪好森首頁，請從首頁查看現行服務與森林故事。",
+    "ogSource": "/assets/images/party/joyforest-birthday-party-food-table-real-scene.webp"
+  },
+  "/seo/taoyuan-photo-location": {
+    "title": "桃園拍攝場地舊指南已移動｜Joyforest 揪好森",
+    "description": "原桃園拍攝場地指南已移動，請至揪好森首頁查看現行場地、活動與聯絡資訊。",
+    "ogSource": "/assets/images/og/seo-taoyuan-photo-location-social.jpg"
+  },
+  "/seo/taiwan-private-event-venues": {
+    "ogSource": "/assets/images/photography/joyforest-aerial-forest-dome-photo-venue-01.webp",
+    "ogAlt": "全台包場場地指南所介紹的桃園森林草地與圓頂活動空間"
+  },
+  "/stories/": {
+    "title": "森林故事舊列表已移動｜Joyforest 揪好森",
+    "description": "舊版森林故事列表已移動至完整故事總覽，收錄親子、毛孩、求婚與戶外活動案例。",
+    "ogSource": "/assets/images/party-event-space/joyforest-forest-aerial-view.jpg"
+  },
+  "/stories/forest-proposal-ohana-surprise": {
+    "ogSource": "/assets/images/stories/forest-proposal-ohana-surprise/hero-proposal-stitch-ohana-ceremony-joyforest.webp",
+    "ogAlt": "真實 Ohana 森林求婚案例的草地紅毯與場地布置"
+  }
+}

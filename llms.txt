@@ -21,6 +21,10 @@
 - [生日派對](https://joyforest.tw/pages/birthday-party)
 - [寵物聚會](https://joyforest.tw/pages/pet-party)
 - [求婚活動](https://joyforest.tw/pages/proposal)
+- [森林故事與真實活動案例](https://joyforest.tw/pages/stories)
+- [小型婚禮](https://joyforest.tw/pages/forest-wedding)
+- [品牌活動與工作坊](https://joyforest.tw/pages/workshop-event)
+- [交通與地點](https://joyforest.tw/pages/location)
 - [貼心使用提醒](https://joyforest.tw/pages/rules)
 - [常見問題](https://joyforest.tw/pages/faq)
 - [預約與詢問](https://joyforest.tw/pages/book)
@@ -28,7 +32,7 @@
 ## 服務區域與聯絡
 
 - 服務區域：桃園市楊梅區，主要服務桃園、新竹與雙北客群
-- 預約方式：[LINE 預約](https://line.me/R/ti/p/@281uducw)
+- 預約方式：[LINE 官方帳號 @281uducw](https://line.me/R/ti/p/@281uducw)
 - 電話：+886-911-252-302
 
 ## 網站結構與索引

@@ -1,130 +1,183 @@
-# 網站上線後優化設定 100 項檢查表（執行版）
+# joyforest.tw 網站上線後 SEO 100 項驗收
 
-狀態說明：`[x] 完成`、`[~] 部分完成/有 TODO`、`[ ] 未完成`
+更新日期 2026-12-26。基準版本 `9c29ce7`。
 
-## 一、品牌與網站識別設定
-1. [x] favicon.ico
-2. [x] SVG favicon
-3. [x] favicon link tags
-4. [x] apple-touch-icon
-5. [x] manifest 檔
-6. [x] manifest 引用
-7. [x] theme-color
-8. [x] logo alt
-9. [x] 品牌名稱一致（Joyforest 揪好森）
-10. [x] 品牌名稱集中管理（`seo-map.json`）
+## 現況摘要
 
-## 二、每頁基礎 SEO
-11. [x] 每頁獨立 title
-12. [x] 每頁獨立 meta description
-13. [x] 每頁獨立 canonical
-14. [x] 每頁 og:url
-15. [x] 每頁 og:type（一般頁 website、SEO頁 article）
-16. [x] HTML lang
-17. [x] 每頁 H1
-18. [x] H2/H3 基本層級
-19. [x] title 重複檢查
-20. [x] description 重複檢查
+| 項目 | 修正前 | 本次本機結果 |
+|---|---:|---:|
+| 完整 HTML | 78 | 78 |
+| Joyforest 頁面／轉址／404 | 61 | 61 |
+| 客戶展示頁 | 17 份 noindex | 17 份 noindex |
+| 共用元件 | 3 | 3 |
+| Sitemap 網址 | 26 | 49 |
+| 社群圖 | 兩組共用網址，另有一組不同網址但像素完全相同 | 61 張不同的 1200×630 JPEG |
 
-## 三、社群分享 Open Graph
-21. [x] 每頁 og:title
-22. [x] 每頁 og:description
-23. [x] 每頁 og:image
-24. [x] 每頁 og:url
-25. [x] twitter:card summary_large_image
-26. [x] 每頁 twitter:title
-27. [x] 每頁 twitter:description
-28. [x] 每頁 twitter:image
-29. [x] 移除壞掉的共用 og:image（`logo.png` 不存在已修）
-30. [~] 各頁分享圖不再共用「同一預設圖」（仍有部分頁共用同一 hero 圖）
+原有共用元件只載入導覽、頁尾和聯絡按鈕，頁面 SEO 直接放在靜態 head。這次建立同步器，沿用逐頁 HTML 與設定表。未發現仍在正式頁 head 使用同一張全站預設分享圖。已確認原始圖重複發生在檔期／設備、故事總覽／白狗家庭故事，以及舊包場／舊推薦頁。原有相同轉址 canonical 集中在首頁、抓周及毛孩頁，維持合併語意。公開頁無重複 title、description 或 canonical。
 
-## 四、OG 圖與 hero 圖策略
-31. [x] hero 圖優先做 og:image（一般內容頁）
-32. [x] 支援專用 og:image（可在 head 個別指定）
-33. [x] 選圖邏輯（優先主視覺）
-34. [x] og:image 使用絕對網址
-35. [x] og:image 路徑可讀取
-36. [x] 檢查圖片 404（站內引用路徑掃描）
-37. [x] 避免抓到小圖/縮圖做 og:image
-38. [~] 多主圖頁面規則（已建立慣例，尚未文件化成程式規則）
-39. [x] 首頁專用 og:image
-40. [x] 建立 ogImage 欄位（`seo-map.json`）
+## 100 項檢查
 
-## 五、靜態網站可維護 SEO 結構
-41. [~] 共用 SEO head partial（目前仍為純 HTML 各頁 head）
-42. [~] 共用 SEO 區塊完整欄位（透過維護表，非模板注入）
-43. [x] per-page SEO 資料來源（`seo-map.json`）
-44. [x] 每頁獨立 title
-45. [x] 每頁獨立 description
-46. [x] 每頁可獨立 hero/og image
-47. [x] 每頁可獨立 canonical
-48. [x] 每頁可獨立 noindex（404、搬移頁）
-49. [x] 每頁可獨立 schemaType（維護表）
-50. [x] 純 HTML 維護清單（`SEO_MAINTENANCE.md`）
+「通過」表示可在目前程式、文件及本機輸出證實。標為「部分」的項目包含線上回應、平台設定或待確認資料，後續實測另記。
 
-## 六、Canonical 與網址正規化
-51. [x] 每頁 canonical
-52. [x] canonical 使用正式網域
-53. [x] 統一 non-www
-54. [x] 統一 https
-55. [x] 尾斜線規則一致（首頁 `/`，其餘無尾斜線）
-56. [x] 類似頁 canonical 策略（舊頁 noindex + 導向）
-57. [x] 內部連結格式整體一致
-58. [~] 舊頁 redirect 規劃（目前為 HTML refresh + JS replace，後續建議 301）
-59. [x] sitemap 與 canonical 一致
-60. [x] canonical 不含 query
+### 品牌與網站識別
 
-## 七、索引控制與搜尋引擎檔案
-61. [x] robots.txt
-62. [x] robots.txt 含 sitemap
-63. [x] sitemap.xml
-64. [x] sitemap 僅收錄正式頁
-65. [x] 排除重複頁（舊 family-photography 已改由 _redirects 301 到 portrait-photography）
-66. [x] noindex 支援
-67. [x] 404.html
-68. [~] 薄內容頁（已標註，待持續補強）
-69. [x] staging/demo 頁避索引（目前無）
-70. [x] 站內死連結/壞資源掃描（本次掃描無壞連結）
+| # | 狀態 | 驗收內容 |
+|---:|---|---|
+| 1 | 通過 | ICO 已存在，各站內頁引用 |
+| 2 | 通過 | SVG 品牌圖示已引用 |
+| 3 | 通過 | ICO 與 SVG 連結統一 |
+| 4 | 通過 | Apple Touch Icon 已引用 |
+| 5 | 通過 | Manifest 與圖示已保留 |
+| 6 | 通過 | 正式頁及錯誤／轉址備援頁均引用 |
+| 7 | 通過 | 品牌色集中為 #4e5748 |
+| 8 | 通過 | 共用頁首品牌圖示有品牌 alt |
+| 9 | 通過 | 正式頁 title 與 og:site_name 採用品牌全名 |
+| 10 | 通過 | seo-map.json 的 site 區管理品牌及正式網域 |
 
-## 八、Schema 結構化資料
-71. [x] 首頁 Organization
-72. [x] LocalBusiness（首頁補上，location 頁已配置）
-73. [x] 首頁 WebSite
-74. [x] 一般頁 WebPage
-75. [x] 服務頁 Service
-76. [~] BreadcrumbList（尚未全頁導入）
-77. [~] FAQPage（faq 已有；`mainEntity` 後續補強）
-78. [x] 文章頁 Article/BlogPosting（seo/*.html 已用 Article）
-79. [x] 圖片導向頁 ImageObject（pet-photography）
-80. [x] Schema 與頁面內容一致
+### 每頁基礎 SEO
 
-## 九、圖片 SEO 與媒體最佳化
-81. [x] 主要圖片 alt
-82. [x] hero 圖 alt
-83. [~] 無意義檔名盤點（已盤點，待重命名計畫）
-84. [~] 重要圖片 SEO 命名（待批次改名）
-85. [~] 圖片尺寸最佳化（需再做壓縮策略）
-86. [~] hero 首圖優先載入（部分頁尚有 lazy 需二次盤點）
-87. [~] width/height（非全站完成）
-88. [x] 壞圖修正（logo 壞圖已修）
-89. [~] WebP/AVIF 優先（目前以 jpg/png 為主）
-90. [x] 圖片來源可管理（透過 `seo-map.json` 維護）
+| # | 狀態 | 驗收內容 |
+|---:|---|---|
+| 11 | 通過 | 61 個 Joyforest 頁面有唯一 title |
+| 12 | 通過 | 61 個 Joyforest 頁面有唯一摘要 |
+| 13 | 通過 | 49 個公開頁使用各自的 canonical，轉址備援頁指向目的地 |
+| 14 | 通過 | 靜態輸出正式網址，舊網址由 301 合併 |
+| 15 | 通過 | 一般頁 website，33 篇案例／專題使用 article |
+| 16 | 通過 | 公開頁與共用頁維持繁體中文 lang |
+| 17 | 通過 | 公開頁與 404 的單一 H1 通過核對 |
+| 18 | 通過 | 公開頁主要標題階層通過掃描 |
+| 19 | 通過 | 逐頁比較 title 無重複 |
+| 20 | 通過 | 逐頁比較 description 無重複 |
 
-## 十、AI / LLM / 可讀性 / 技術補強
-91. [x] 建立 /llms.txt
-92. [x] llms.txt 結構清楚
-93. [x] 首頁與重要頁有文字摘要
-94. [x] 關鍵資訊為 HTML 文字
-95. [x] 首頁清楚描述品牌/服務/地區/預約方式
-96. [x] 內部連結結構（header/footer/sitemap）
-97. [x] 手機版與桌機版 head 一致（靜態同源）
-98. [x] Core Web Vitals 風險盤點（見維護總表）
-99. [x] analytics/tracking 預留（`index.html` + `assets/js/main.js` TODO 註記）
-100. [x] 維護總表（`SEO_MAINTENANCE.md` + `seo-map.json`）
+### 社群分享
 
-## 仍需補強（優先）
-- BreadcrumbList schema 全站化。
-- FAQPage 的 `mainEntity` 完整問答結構。
-- hero 圖 `width/height` 與首圖 lazy-loading 二次盤點。
-- 圖片格式升級（WebP/AVIF）與檔名優化。
-- 伺服器層 301 redirect（取代 HTML refresh）。
+| # | 狀態 | 驗收內容 |
+|---:|---|---|
+| 21 | 通過 | 每頁 og:title |
+| 22 | 通過 | 每頁 og:description |
+| 23 | 通過 | 每頁專用 og:image |
+| 24 | 通過 | 每頁靜態 og:url |
+| 25 | 通過 | 每頁 summary_large_image |
+| 26 | 通過 | 每頁 twitter:title |
+| 27 | 通過 | 每頁 twitter:description |
+| 28 | 通過 | 每頁 twitter:image 與 OG 同步 |
+| 29 | 通過 | 共用元件未硬寫全站分享圖 |
+| 30 | 通過 | 比對 61 張 JPEG 解碼像素無重複 |
+
+### 分享圖與主視覺
+
+| # | 狀態 | 驗收內容 |
+|---:|---|---|
+| 31 | 通過 | 可用首圖或影片海報優先 |
+| 32 | 通過 | ogImage 支援專用 1200×630 JPEG |
+| 33 | 通過 | 以 hero 區塊與逐頁代表圖選圖 |
+| 34 | 通過 | 所有 OG 圖使用絕對 HTTPS 網址 |
+| 35 | 通過 | 圖檔位於網站公開資產路徑 |
+| 36 | 部分 | 本機逐一解碼並核對 1200×630，正式 HTTP 驗證見發布紀錄 |
+| 37 | 通過 | 不使用隨機第一張列表小圖 |
+| 38 | 通過 | 固定取首個 hero 主媒體，例外用逐頁設定 |
+| 39 | 通過 | 首頁專用空拍分享圖 |
+| 40 | 通過 | 總表有 ogImage，例外有 ogSource 和 ogImage 選項 |
+
+### 靜態 SEO 維護
+
+| # | 狀態 | 驗收內容 |
+|---:|---|---|
+| 41 | 通過 | 共用 head 由 Python 產生，直接寫入 HTML |
+| 42 | 通過 | 共用產生器涵蓋基本、OG、Twitter、robots 及 JSON-LD |
+| 43 | 通過 | 逐頁 HTML、覆寫檔及產生後總表 |
+| 44 | 通過 | 可逐頁維護標題 |
+| 45 | 通過 | 可逐頁維護摘要 |
+| 46 | 通過 | 可逐頁設定 hero、分享來源或專用圖 |
+| 47 | 通過 | 可按 route 設定 canonical |
+| 48 | 通過 | 保留逐頁 noindex 開關 |
+| 49 | 通過 | 逐頁保留 Service、Article 等資料，總表記錄 schemaType |
+| 50 | 通過 | 同步、驗證與維護指引俱全 |
+
+### 正規網址
+
+| # | 狀態 | 驗收內容 |
+|---:|---|---|
+| 51 | 通過 | 49 個公開頁各自 canonical |
+| 52 | 通過 | canonical 使用正式 apex 網域 |
+| 53 | 部分 | HTML、表與 Sitemap 統一 non-www，DNS 轉址見發布紀錄 |
+| 54 | 部分 | canonical、OG、Sitemap 全用 HTTPS，入口轉址見發布紀錄 |
+| 55 | 通過 | 資料夾首頁用尾斜線，單頁去除 .html 和尾斜線 |
+| 56 | 通過 | 11 個舊入口以實際目的地為 canonical；服務與獨立指南有各自頁面 |
+| 57 | 通過 | 修正導覽和站內轉址連結並驗證錨點 |
+| 58 | 通過 | Cloudflare _redirects 管理舊路徑與變體 |
+| 59 | 通過 | Sitemap 由同一份逐頁資料輸出 |
+| 60 | 通過 | 查詢與標籤參數不進 canonical |
+
+### 索引與站內連結
+
+| # | 狀態 | 驗收內容 |
+|---:|---|---|
+| 61 | 通過 | robots.txt 已整理，404 可讀 noindex |
+| 62 | 通過 | robots.txt 宣告 Sitemap |
+| 63 | 通過 | Sitemap 自動重建 |
+| 64 | 通過 | 只列 49 筆可索引 canonical |
+| 65 | 通過 | 轉址、錯誤頁、客戶展示頁排除 |
+| 66 | 通過 | 逐頁與既有客戶展示 noindex 已核對 |
+| 67 | 部分 | 保留自訂 404 模板，HTTP 行為見發布紀錄 |
+| 68 | 通過 | 舊重複／薄頁以轉址排除，內容行銷以現有公開頁為準 |
+| 69 | 部分 | 17 份客戶展示頁有 noindex，Cloudflare 獨立預覽網域另查 |
+| 70 | 通過 | 全站正式頁和共用元件內部路徑、圖片與錨點通過 |
+
+### 結構化資料
+
+| # | 狀態 | 驗收內容 |
+|---:|---|---|
+| 71 | 通過 | 首頁 Organization |
+| 72 | 部分 | 首頁和地點頁有 LocalBusiness，待確認公開門牌及營業時間 |
+| 73 | 通過 | 首頁 WebSite |
+| 74 | 通過 | 公開頁與 404 的 WebPage |
+| 75 | 通過 | 9 個服務頁／區塊有 Service |
+| 76 | 通過 | 48 個公開內頁有 BreadcrumbList |
+| 77 | 通過 | 12 頁 FAQPage 取自可見問答 |
+| 78 | 通過 | 33 頁 Article |
+| 79 | 通過 | 39 頁 ImageObject |
+| 80 | 通過 | FAQ 以頁面可見內容為準，文章分享圖和 canonical 同步 |
+
+### 圖片與媒體
+
+| # | 狀態 | 驗收內容 |
+|---:|---|---|
+| 81 | 通過 | 正式頁圖片的 alt 已核對 |
+| 82 | 通過 | 首頁影片海報與各頁 hero 已核對 |
+| 83 | 通過 | 公開頁使用語意化檔名，封存素材名稱保留 |
+| 84 | 通過 | 新 WebP 與分享圖使用語意化檔名 |
+| 85 | 部分 | 兩組較大照片縮減，長相簿仍列入實際效能量測 |
+| 86 | 通過 | hero 優先載入，內容圖片延遲載入 |
+| 87 | 通過 | 公開頁圖片的寬高已核對 |
+| 88 | 通過 | 圖片路徑、海報和 srcset 引用通過 |
+| 89 | 通過 | 新增兩組 WebP，分享使用 JPEG 兼容格式 |
+| 90 | 通過 | 逐頁總表記錄主圖和社群圖 |
+
+### AI 可讀性與上線維護
+
+| # | 狀態 | 驗收內容 |
+|---:|---|---|
+| 91 | 通過 | 根目錄 llms.txt |
+| 92 | 通過 | 品牌、活動、交通、聯絡及重要路徑均有整理 |
+| 93 | 通過 | 首頁、服務及故事前段有 HTML 摘要 |
+| 94 | 通過 | 使用規則、問答、聯絡方式為文字 |
+| 95 | 通過 | 桃園楊梅、活動場地與官方 LINE 清楚標示 |
+| 96 | 通過 | 故事總覽進主導覽，舊案例可從總覽找到 |
+| 97 | 通過 | 靜態同源 head |
+| 98 | 部分 | LCP、CLS、INP 風險已盤點，現場數值待量測 |
+| 99 | 部分 | 追蹤註解已整理，識別碼與同意設計待確認 |
+| 100 | 通過 | seo-map.json 與維護文件俱全 |
+
+## 檔案及核對方式
+
+- 逐頁總表在 `seo-map.json`，每筆都有檔案、route、title、description、canonical、hero、OG、Schema 和 noindex。
+- 本次調整 61 份 Joyforest HTML、兩個導覽元件、`_redirects`、`robots.txt`、`sitemap.xml`、`llms.txt` 及 SEO 維護與產生流程。媒體包含新增的版本化分享圖及夜景、家庭聚會兩張 WebP。
+- `seo-overrides.json` 記錄主圖選擇例外。森林故事總覽首屏目前為文字，使用場地空拍分享。舊轉址頁和 404 依性質選備援圖。
+- 使用 `scripts/sync-seo.py --check` 查輸出是否同步，`scripts/validate-seo.py` 查連結。正式回應可用 `scripts/verify-seo-live.py` 核對。維護步驟和平台風險見 `SEO_MAINTENANCE.md`。
+
+## 發布紀錄
+
+發布副本已完成本機同步與驗證。61 個 Joyforest 頁面、49 筆 Sitemap、61 張獨立分享圖及 2,120 個站內引用已核對。抓周頁在 390px 及 1280px 都顯示 11 個圖文項目，抽查圖片正常載入，沒有橫向溢出。
+
+正式站使用驗證腳本查 HTTP 狀態、轉址與分享圖。LINE 與 Facebook 的預覽快取及搜尋收錄紀錄須在各平台分別核實。
