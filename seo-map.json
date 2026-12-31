@@ -373,6 +373,22 @@
       "noindex": false
     },
     {
+      "pageFile": "pages/taoyuan-travel.html",
+      "route": "/pages/taoyuan-travel",
+      "title": "桃園旅遊美食地圖｜楊梅親子、寵物友善、老街與攝影景點｜Joyforest 揪好森",
+      "description": "以揪好森桃園楊梅為出發點，探索桃園在地餐廳、台灣小吃、夜市、親子手作、寵物友善公園、海岸與攝影景點。中英雙語、實拍照片、交通、門票、營業時間、地圖及順遊路線。",
+      "canonical": "https://joyforest.tw/pages/taoyuan-travel",
+      "heroImage": "https://joyforest.tw/assets/images/travel/fugang.jpg",
+      "ogImage": "https://joyforest.tw/assets/images/og/pages-taoyuan-travel-social-4c93b8040488.jpg",
+      "ogSource": "https://joyforest.tw/assets/images/travel/fugang.jpg",
+      "schemaType": [
+        "BreadcrumbList",
+        "ItemList",
+        "WebPage"
+      ],
+      "noindex": false
+    },
+    {
       "pageFile": "pages/workshop-event.html",
       "route": "/pages/workshop-event",
       "title": "品牌活動・工作坊｜Joyforest 揪好森",
